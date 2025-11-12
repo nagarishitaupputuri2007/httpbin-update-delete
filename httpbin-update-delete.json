@@ -1,0 +1,33 @@
+{
+  "PUT_Requests": [
+    {
+      "url": "https://httpbin.org/put",
+      "json": {
+        "name": "Alice Johnson",
+        "job": "Engineer"
+      },
+      "status": 200,
+      "timestamp": "2025-11-12T15:20:00Z",
+      "note": "Profile updated successfully (echoed back)."
+    },
+    {
+      "url": "https://httpbin.org/put",
+      "json": {
+        "name": "Bob Williams",
+        "job": "Designer"
+      },
+      "status": 200,
+      "timestamp": "2025-11-12T15:21:00Z",
+      "note": "Profile updated successfully (echoed back)."
+    }
+  ],
+  "DELETE_Request": {
+    "url": "https://httpbin.org/delete",
+    "json": {
+      "id": 2
+    },
+    "status": 200,
+    "timestamp": "2025-11-12T15:22:00Z",
+    "note": "User deleted successfully (echoed back, not persisted)."
+  }
+}
